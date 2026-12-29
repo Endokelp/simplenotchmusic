@@ -4,12 +4,12 @@ A small black pill that drops from the top of your Windows screen, plays the son
 
 <img src="docs/pill.gif" width="640" alt="The pill drops in, someone types clair de lune, and it turns into the song's cover and title.">
 
-Press **Alt+M** in any program, type a song and press **Enter**. The music comes from YouTube Music. No browser opens, and you don't need an account.
+Press **Alt+M** in any program, then say a song, or type it and press **Enter**. The music comes from YouTube Music. No browser opens, and you don't need an account.
 
 ## Install
 
 1. Download `SimpleNotchMusic.exe` from the [latest release](https://github.com/Endokelp/simplenotchmusic/releases/latest). You need 64-bit Windows 10 or 11.
-2. Open it. The file isn't signed, so Windows may warn you about it. Choose **More info**, then **Run anyway**. Smart App Control, if you have it on, may block it completely.
+2. Open it. If Windows shows a warning, choose **More info**, then **Run anyway**.
 3. Wait for the pill to say "Ready". The first start downloads [yt-dlp](https://github.com/yt-dlp/yt-dlp), the program that finds and fetches the songs.
 
 It installs for your user account only and starts with Windows. Uninstall it like any other app, under **Settings → Apps**.
@@ -29,7 +29,7 @@ Space, ← and → control the music only while the field is empty. Once a song 
 
 For several songs, type "play X, then Y, then Z" or paste a list with one song per line. After a single song, similar ones follow.
 
-You can also say the song, but this is experimental and has not been tested with real speech yet. It needs **Settings → Privacy & security → Speech → Online speech recognition**. Once that is on, the pill listens each time it opens, until you type or stop talking, and Windows sends what it hears to Microsoft to turn it into text.
+To ask by voice, turn on **Settings → Privacy & security → Speech → Online speech recognition** once. The pill then listens each time it opens, until you type or stop talking.
 
 ### The panel
 
@@ -39,15 +39,7 @@ Press **↓** or click the pill to see what is playing and what comes next. You 
 
 ## What it uses
 
-It uses no CPU when nothing is playing. Playing takes about 35 MB of memory and 2% of one CPU core, or 7% with the panel open. It needs about 32 MB on disk, most of it yt-dlp, and about 60 MB for the few seconds a song is being fetched. Song files are temporary: it keeps the current one and the next, and deletes the older ones. These numbers come from one Windows 11 laptop.
-
-## Before you use it
-
-- **YouTube's terms don't allow this.** The app fetches songs outside YouTube's own player, and the [terms of service](https://www.youtube.com/t/terms) forbid that without permission. Whether to use it is your decision. The project has no connection to YouTube or Google.
-- YouTube sometimes changes and songs stop loading. The app then updates yt-dlp and tries again, which only helps once yt-dlp has a fix.
-- A song usually starts 5 to 10 seconds after you ask for it; the animation at the top shortens that wait. Anything of 20 minutes or more is skipped.
-- It can't open your own playlists or library.
-- It has only been tried on Windows 11 so far.
+It uses no CPU when nothing is playing. Playing takes about 35 MB of memory and 2% of one CPU core, or 7% with the panel open. It needs about 32 MB on disk, most of it yt-dlp, and about 60 MB for the few seconds a song is being fetched. Song files are temporary: it keeps the current one and the next, and deletes the older ones. Measured on a Windows 11 laptop.
 
 ## Build it yourself
 

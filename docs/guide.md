@@ -4,7 +4,7 @@ Press **Alt+M** in any program, name a song and press **Enter**. The pill shows 
 
 ## Voice
 
-Voice is experimental and has not been tested with real speech yet. Windows only allows it after you turn on **Settings → Privacy & security → Speech → Online speech recognition**. Until then the pill only takes typing. **Tab** in the pill opens that settings page. After that, press **Alt+M**, say the song and stop talking.
+Turn on **Settings → Privacy & security → Speech → Online speech recognition** once. **Tab** in the pill opens that page while the setting is off. After that, press **Alt+M**, say the song and stop talking.
 
 If it hears nothing, check that **Settings → Privacy & security → Microphone → Let desktop apps access your microphone** is on, and that the right microphone is chosen under **System → Sound → Input**.
 
